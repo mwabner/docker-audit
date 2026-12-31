@@ -62,11 +62,6 @@ pip install pytest
 python3 -m pytest -q
 ```
 
-## Background
-
-Built AI-assisted with Claude Code, from a real incident on my own server; design, review and testing by me.
-Part of a private tool I use to document and check my home server.
-
 ## License
 
 MIT
