@@ -12,7 +12,7 @@ On a small self-hosted server, containers run as many different users: `1000`, `
 One careless `chown -R` or an update script with the wrong `umask`, and a database can no longer read its own files.
 It keeps running for a while – until the next checkpoint, then it crashes with `PANIC: could not open file "global/pg_control": Permission denied`.
 
-This happened on my home server: one recursive `chown` broke two Postgres databases and a third service, and nobody noticed for a day.
+A recursive `chown` can break database and service permissions without an obvious immediate warning.
 `docker-audit permissions` would have reported it at once. It now runs every night.
 
 ## What it checks
